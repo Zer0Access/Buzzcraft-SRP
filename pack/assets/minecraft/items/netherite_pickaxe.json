@@ -1,0 +1,52 @@
+{
+  "oversized_in_gui": true,
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:enchantments",
+    "value": [
+      {
+        "enchantments": "zer0:tool_reach",
+        "levels": { "min": 3 }
+      }
+    ],
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "zer0:item/lengthy_pickaxe3"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:enchantments",
+      "value": [
+        {
+          "enchantments": "zer0:tool_reach",
+          "levels": { "min": 2 }
+        }
+      ],
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "zer0:item/lengthy_pickaxe2"
+      },
+      "on_false": {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:enchantments",
+        "value": [
+          {
+            "enchantments": "zer0:tool_reach",
+            "levels": { "min": 1 }
+          }
+        ],
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "zer0:item/lengthy_pickaxe1"
+        },
+        "on_false": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_pickaxe"
+        }
+      }
+    }
+  }
+}

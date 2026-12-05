@@ -1,0 +1,55 @@
+{
+  "oversized_in_gui": true,
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:component",
+    "predicate": "minecraft:custom_data",
+    "value": {
+      "name": "netherite_stick"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "zer0:item/netherite_stick"
+    },
+    "on_false": {
+      "type": "minecraft:condition",
+      "property": "minecraft:component",
+      "predicate": "minecraft:custom_data",
+      "value": {
+        "name": "long_netherite_stick"
+      },
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "zer0:item/long_netherite_stick"
+      },
+      "on_false": {
+        "type": "minecraft:condition",
+        "property": "minecraft:component",
+        "predicate": "minecraft:custom_data",
+        "value": {
+          "name": "long_bread"
+        },
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "zer0:item/long_bread"
+        },
+        "on_false": {
+          "type": "minecraft:condition",
+          "property": "minecraft:component",
+          "predicate": "minecraft:custom_data",
+          "value": {
+            "name": "long_breeze_rod"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "zer0:item/long_breeze_rod"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/music_disc_ward"
+          }
+        }
+      }
+    }
+  }
+}
