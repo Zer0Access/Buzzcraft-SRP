@@ -7,7 +7,9 @@
     "value": [
       {
         "enchantments": "zer0:tool_reach",
-        "levels": { "min": 3 }
+        "levels": {
+          "min": 3
+        }
       }
     ],
     "on_true": {
@@ -21,7 +23,9 @@
       "value": [
         {
           "enchantments": "zer0:tool_reach",
-          "levels": { "min": 2 }
+          "levels": {
+            "min": 2
+          }
         }
       ],
       "on_true": {
@@ -35,7 +39,9 @@
         "value": [
           {
             "enchantments": "zer0:tool_reach",
-            "levels": { "min": 1 }
+            "levels": {
+              "min": 1
+            }
           }
         ],
         "on_true": {
@@ -43,8 +49,20 @@
           "model": "zer0:item/lengthy_pickaxe1"
         },
         "on_false": {
-          "type": "minecraft:model",
-          "model": "minecraft:item/netherite_pickaxe"
+          "type": "minecraft:condition",
+          "property": "minecraft:component",
+          "predicate": "minecraft:custom_data",
+          "value": {
+            "name": "netherite_paxel"
+          },
+          "on_true": {
+            "type": "minecraft:model",
+            "model": "zer0:item/netherite_paxel"
+          },
+          "on_false": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_pickaxe"
+          }
         }
       }
     }
