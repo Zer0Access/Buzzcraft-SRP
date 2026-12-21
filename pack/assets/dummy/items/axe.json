@@ -1,0 +1,315 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "material": "netherite"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/netherite/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/netherite/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/netherite/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/netherite_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "diamond"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/diamond/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/diamond/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/diamond/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/diamond_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "gold"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/gold/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/gold/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/gold/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/golden_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "iron"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/iron/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/iron/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/iron/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/iron_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "copper"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/copper/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/copper/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/copper/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/copper_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "stone"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/stone/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/stone/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/stone/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/stone_axe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "wooden"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/wooden/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/wooden/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/axe/wooden/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/wooden_axe"
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/axe"
+        }
+    },
+    "oversized_in_gui": true
+}

@@ -1,75 +1,50 @@
 {
-  "oversized_in_gui": true,
-  "model": {
-    "type": "minecraft:condition",
-    "property": "minecraft:component",
-    "predicate": "minecraft:enchantments",
-    "value": [
-      {
-        "enchantments": "zer0:mace_reach",
-        "levels": {
-          "min": 5
-        }
-      }
-    ],
-    "on_true": {
-      "type": "minecraft:model",
-      "model": "zer0:item/secret_lengthy_mace"
-    },
-    "on_false": {
-      "type": "minecraft:condition",
-      "property": "minecraft:component",
-      "predicate": "minecraft:enchantments",
-      "value": [
-        {
-          "enchantments": "zer0:mace_reach",
-          "levels": {
-            "min": 3
-          }
-        }
-      ],
-      "on_true": {
-        "type": "minecraft:model",
-        "model": "zer0:item/lengthy_mace3"
-      },
-      "on_false": {
-        "type": "minecraft:condition",
+    "model": {
+        "type": "minecraft:select",
         "property": "minecraft:component",
-        "predicate": "minecraft:enchantments",
-        "value": [
-          {
-            "enchantments": "zer0:mace_reach",
-            "levels": {
-              "min": 2
-            }
-          }
-        ],
-        "on_true": {
-          "type": "minecraft:model",
-          "model": "zer0:item/lengthy_mace2"
-        },
-        "on_false": {
-          "type": "minecraft:condition",
-          "property": "minecraft:component",
-          "predicate": "minecraft:enchantments",
-          "value": [
+        "component": "minecraft:enchantments",
+        "cases": [
             {
-              "enchantments": "zer0:mace_reach",
-              "levels": {
-                "min": 1
-              }
+                "when": {
+                    "zer0:mace_reach": 1
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/lengthy/mace/1"
+                }
+            },
+            {
+                "when": {
+                    "zer0:mace_reach": 2
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/lengthy/mace/2"
+                }
+            },
+            {
+                "when": {
+                    "zer0:mace_reach": 3
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/lengthy/mace/3"
+                }
+            },
+            {
+                "when": {
+                    "zer0:mace_reach": 5
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/lengthy/mace/secret"
+                }
             }
-          ],
-          "on_true": {
-            "type": "minecraft:model",
-            "model": "zer0:item/lengthy_mace1"
-          },
-          "on_false": {
+        ],
+        "fallback": {
             "type": "minecraft:model",
             "model": "minecraft:item/mace"
-          }
         }
-      }
-    }
-  }
+    },
+    "oversized_in_gui": true
 }

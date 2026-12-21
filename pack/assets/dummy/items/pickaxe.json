@@ -1,0 +1,315 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "material": "netherite"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/netherite/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/netherite/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/netherite/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/netherite_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "diamond"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/diamond/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/diamond/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/diamond/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/diamond_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "gold"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/gold/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/gold/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/gold/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/golden_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "iron"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/iron/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/iron/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/iron/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/iron_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "copper"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/copper/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/copper/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/copper/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/copper_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "stone"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/stone/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/stone/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/stone/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/stone_pickaxe"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "wooden"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/wooden/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/wooden/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/pickaxe/wooden/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/wooden_pickaxe"
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/pickaxe"
+        }
+    },
+    "oversized_in_gui": true
+}

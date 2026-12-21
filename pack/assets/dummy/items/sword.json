@@ -1,0 +1,315 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "material": "netherite"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/netherite/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/netherite/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/netherite/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/netherite_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "diamond"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/diamond/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/diamond/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/diamond/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/diamond_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "gold"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/gold/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/gold/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/gold/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/golden_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "iron"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/iron/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/iron/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/iron/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/iron_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "copper"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/copper/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/copper/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/copper/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/copper_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "stone"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/stone/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/stone/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/stone/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/stone_sword"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "wooden"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/wooden/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/wooden/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/sword/wooden/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/wooden_sword"
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/sword"
+        }
+    },
+    "oversized_in_gui": true
+}

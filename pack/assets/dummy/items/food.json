@@ -1,0 +1,23 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "name": "long_bread"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/long_bread"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/food"
+        }
+    },
+    "oversized_in_gui": true
+}

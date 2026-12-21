@@ -1,0 +1,315 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "material": "netherite"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/netherite/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/netherite/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/netherite/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/netherite"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "diamond"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/diamond/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/diamond/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/diamond/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/diamond"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "gold"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/gold/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/gold/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/gold/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/gold"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "iron"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/iron/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/iron/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/iron/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/iron"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "copper"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/copper/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/copper/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/copper/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/copper"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "stone"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/stone/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/stone/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/stone/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/stone"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "wooden"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/wooden/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/wooden/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/wooden/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "zer0:item/paxel/wooden"
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/paxel"
+        }
+    },
+    "oversized_in_gui": true
+}

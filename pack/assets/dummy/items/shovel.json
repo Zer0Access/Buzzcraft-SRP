@@ -1,0 +1,315 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "material": "netherite"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/netherite/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/netherite/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/netherite/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/netherite_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "diamond"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/diamond/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/diamond/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/diamond/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/diamond_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "gold"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/gold/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/gold/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/gold/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/golden_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "iron"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/iron/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/iron/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/iron/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/iron_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "copper"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/copper/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/copper/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/copper/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/copper_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "stone"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/stone/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/stone/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/stone/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/stone_shovel"
+                    }
+                }
+            },
+            {
+                "when": {
+                    "material": "wooden"
+                },
+                "model": {
+                    "type": "minecraft:select",
+                    "property": "minecraft:component",
+                    "component": "minecraft:enchantments",
+                    "cases": [
+                        {
+                            "when": {
+                                "zer0:tool_reach": 1
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/wooden/1"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 2
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/wooden/2"
+                            }
+                        },
+                        {
+                            "when": {
+                                "zer0:tool_reach": 3
+                            },
+                            "model": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/shovel/wooden/3"
+                            }
+                        }
+                    ],
+                    "fallback": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/wooden_shovel"
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/shovel"
+        }
+    },
+    "oversized_in_gui": true
+}

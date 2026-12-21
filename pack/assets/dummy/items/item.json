@@ -1,0 +1,41 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_data",
+        "cases": [
+            {
+                "when": {
+                    "name": "long_breeze_rod"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/long_breeze_rod"
+                }
+            },
+            {
+                "when": {
+                    "name": "long_netherite_stick"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/long_netherite_stick"
+                }
+            },
+            {
+                "when": {
+                    "name": "netherite_stick"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/netherite_stick"
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "dummy:item/item"
+        }
+    },
+    "oversized_in_gui": true
+}
