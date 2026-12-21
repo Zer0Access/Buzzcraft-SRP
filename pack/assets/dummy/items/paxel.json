@@ -9,41 +9,52 @@
                     "material": "netherite"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/netherite/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/netherite/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/netherite/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/netherite"
+                        "model": "zer0:item/lengthy/paxel/netherite/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/netherite/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/netherite/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/netherite"
+                            }
+                        }
                     }
                 }
             },
@@ -52,41 +63,52 @@
                     "material": "diamond"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/diamond/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/diamond/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/diamond/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/diamond"
+                        "model": "zer0:item/lengthy/paxel/diamond/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/diamond/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/diamond/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/diamond"
+                            }
+                        }
                     }
                 }
             },
@@ -95,41 +117,52 @@
                     "material": "gold"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/gold/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/gold/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/gold/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/gold"
+                        "model": "zer0:item/lengthy/paxel/gold/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/gold/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/gold/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/gold"
+                            }
+                        }
                     }
                 }
             },
@@ -138,41 +171,52 @@
                     "material": "iron"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/iron/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/iron/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/iron/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/iron"
+                        "model": "zer0:item/lengthy/paxel/iron/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/iron/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/iron/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/iron"
+                            }
+                        }
                     }
                 }
             },
@@ -181,41 +225,52 @@
                     "material": "copper"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/copper/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/copper/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/copper/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/copper"
+                        "model": "zer0:item/lengthy/paxel/copper/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/copper/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/copper/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/copper"
+                            }
+                        }
                     }
                 }
             },
@@ -224,41 +279,52 @@
                     "material": "stone"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/stone/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/stone/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/stone/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/stone"
+                        "model": "zer0:item/lengthy/paxel/stone/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/stone/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/stone/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/stone"
+                            }
+                        }
                     }
                 }
             },
@@ -267,41 +333,52 @@
                     "material": "wooden"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/wooden/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/wooden/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/paxel/wooden/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "zer0:item/paxel/wooden"
+                        "model": "zer0:item/lengthy/paxel/wooden/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/paxel/wooden/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/paxel/wooden/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/paxel/wooden"
+                            }
+                        }
                     }
                 }
             }

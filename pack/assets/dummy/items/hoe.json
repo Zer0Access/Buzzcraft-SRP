@@ -9,41 +9,52 @@
                     "material": "netherite"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/netherite/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/netherite/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/netherite/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/netherite_hoe"
+                        "model": "zer0:item/lengthy/hoe/netherite/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/netherite/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/netherite/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/netherite_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -52,41 +63,52 @@
                     "material": "diamond"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/diamond/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/diamond/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/diamond/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/diamond_hoe"
+                        "model": "zer0:item/lengthy/hoe/diamond/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/diamond/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/diamond/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/diamond_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -95,41 +117,52 @@
                     "material": "gold"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/gold/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/gold/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/gold/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/golden_hoe"
+                        "model": "zer0:item/lengthy/hoe/gold/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/gold/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/gold/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/golden_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -138,41 +171,52 @@
                     "material": "iron"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/iron/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/iron/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/iron/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/iron_hoe"
+                        "model": "zer0:item/lengthy/hoe/iron/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/iron/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/iron/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/iron_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -181,41 +225,52 @@
                     "material": "copper"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/copper/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/copper/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/copper/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/copper_hoe"
+                        "model": "zer0:item/lengthy/hoe/copper/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/copper/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/copper/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/copper_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -224,41 +279,52 @@
                     "material": "stone"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/stone/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/stone/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/stone/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/stone_hoe"
+                        "model": "zer0:item/lengthy/hoe/stone/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/stone/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/stone/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/stone_hoe"
+                            }
+                        }
                     }
                 }
             },
@@ -267,41 +333,52 @@
                     "material": "wooden"
                 },
                 "model": {
-                    "type": "minecraft:select",
+                    "type": "minecraft:condition",
                     "property": "minecraft:component",
-                    "component": "minecraft:enchantments",
-                    "cases": [
+                    "predicate": "minecraft:enchantments",
+                    "value": [
                         {
-                            "when": {
-                                "zer0:tool_reach": 1
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/wooden/1"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 2
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/wooden/2"
-                            }
-                        },
-                        {
-                            "when": {
-                                "zer0:tool_reach": 3
-                            },
-                            "model": {
-                                "type": "minecraft:model",
-                                "model": "zer0:item/lengthy/hoe/wooden/3"
-                            }
+                            "enchantments": "zer0:tool_reach",
+                            "levels": 1
                         }
                     ],
-                    "fallback": {
+                    "on_true": {
                         "type": "minecraft:model",
-                        "model": "minecraft:item/wooden_hoe"
+                        "model": "zer0:item/lengthy/hoe/wooden/1"
+                    },
+                    "on_false": {
+                        "type": "minecraft:condition",
+                        "property": "minecraft:component",
+                        "predicate": "minecraft:enchantments",
+                        "value": [
+                            {
+                                "enchantments": "zer0:tool_reach",
+                                "levels": 2
+                            }
+                        ],
+                        "on_true": {
+                            "type": "minecraft:model",
+                            "model": "zer0:item/lengthy/hoe/wooden/2"
+                        },
+                        "on_false": {
+                            "type": "minecraft:condition",
+                            "property": "minecraft:component",
+                            "predicate": "minecraft:enchantments",
+                            "value": [
+                                {
+                                    "enchantments": "zer0:tool_reach",
+                                    "levels": 3
+                                }
+                            ],
+                            "on_true": {
+                                "type": "minecraft:model",
+                                "model": "zer0:item/lengthy/hoe/wooden/3"
+                            },
+                            "on_false": {
+                                "type": "minecraft:model",
+                                "model": "minecraft:item/wooden_hoe"
+                            }
+                        }
                     }
                 }
             }
