@@ -1,0 +1,42 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"layer0": "zer0:item/long_soggy_toast"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [0, -90, 55],
+			"translation": [0, 25.5, -3.25],
+			"scale": [3, 3, 0.8]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [0, 90, -55],
+			"translation": [0, 25.5, -3.25],
+			"scale": [3, 3, 0.8]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, 25],
+			"translation": [1.13, 4.2, 1.13],
+			"scale": [2, 2, 2]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, -25],
+			"translation": [1.13, 4.2, 1.13],
+			"scale": [2, 2, 2]
+		},
+		"ground": {
+			"translation": [0, 7, 0],
+			"scale": [1.5, 1.5, 1]
+		},
+		"gui": {
+			"translation": [24, 23, 0],
+			"scale": [4, 4, 4]
+		},
+		"on_shelf": {
+			"translation": [0, 0, -3],
+			"scale": [1.7, 1.7, 1.7]
+		}
+	}
+}

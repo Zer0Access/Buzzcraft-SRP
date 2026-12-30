@@ -12,6 +12,24 @@
                     "type": "minecraft:model",
                     "model": "zer0:item/long_bread"
                 }
+            },
+            {
+                "when": {
+                    "name": "soggy_toast"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/soggy_toast"
+                }
+            },
+            {
+                "when": {
+                    "name": "long_soggy_toast"
+                },
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "zer0:item/long_soggy_toast"
+                }
             }
         ],
         "fallback": {
